@@ -1,0 +1,56 @@
+ID,Nome,Email,Departamento,DataNascimento,IdadeAnos,Nivel,Username,UltimoAcesso,DiasDesdeUltimoAcesso,Status,SO
+779,Ester Novaes,santosamanda@example.net,TI,22/12/1982,43,SENIOR,joanacamargo,1900-01-01,45917,Inativo,Windows
+806,Milena Albuquerque,yago97@example.org,Recursos Humanos,28/03/1990,35,SENIOR,bsousa,1900-01-01,45917,Inativo,Windows
+597,Eloá Cavalcante,cavalcantiana-vitoria@example.org,TI,30/05/2009,16,MENOR APRENDIZ,vinicius73,1900-01-01,45917,Inativo,MacOS
+666,Josué Lopes,luisadas-neves@example.org,Recursos Humanos,05/02/1988,37,SENIOR,marcos-viniciuspacheco,1900-01-01,45917,Inativo,Linux
+562,Hadassa Peixoto,bcasa-grande@example.net,Financeiro,08/12/2004,21,PLENO,siqueirajoao-lucas,1900-01-01,45917,Inativo,Windows
+965,Luara Cirino,ferreiramariah@example.org,Recursos Humanos,08/04/2006,19,PLENO,lorena96,1900-01-01,45917,Inativo,MacOS
+998,Manuella Barbosa,melinarios@example.org,Marketing,02/05/1977,48,SENIOR,valentinanogueira,2025-04-24,148,Inativo,Windows
+701,Mariah Mendes,helena01@example.net,Recursos Humanos,09/11/2000,25,PLENO,carvalhoaylla,1900-01-01,45917,Inativo,Windows
+446,Hellena Fonseca,ferreirabrenda@example.org,Financeiro,27/10/2005,20,PLENO,alexia37,1900-01-01,45917,Inativo,Linux
+238,Mirella Alves,sabrina21@example.org,Recursos Humanos,12/02/1992,33,SENIOR,emanuelabreu,1900-01-01,45917,Inativo,Linux
+189,Gustavo Barros,da-cunhadavi@example.org,TI,26/09/2007,18,PLENO,maria-laurajesus,1900-01-01,45917,Inativo,MacOS
+231,Fernando Correia,scavalcanti@example.org,Recursos Humanos,21/08/1986,39,SENIOR,diasyago,2025-04-01,171,Inativo,Linux
+620,Emanuel Novais,yasmin17@example.com,Vendas,29/08/2004,21,PLENO,tcardoso,1900-01-01,45917,Inativo,Linux
+244,Lorenzo Mendonça,samaria-laura@example.com,Financeiro,09/08/1993,32,SENIOR,ferreiraaugusto,1900-01-01,45917,Inativo,MacOS
+244,Lorenzo Mendonça,samaria-laura@example.com,Financeiro,09/08/1993,32,SENIOR,ferreiraaugusto,1900-01-01,45917,Inativo,Linux
+506,Arthur Miguel Dias,kevinfonseca@example.com,Vendas,29/09/2003,22,PLENO,rochacatarina,1900-01-01,45917,Inativo,MacOS
+393,Jade Lopes,clima@example.org,Marketing,02/10/1993,32,SENIOR,calbuquerque,1900-01-01,45917,Inativo,MacOS
+929,Luara Dias,kamilly15@example.net,Vendas,01/09/1975,50,SENIOR,leonardo18,1900-01-01,45917,Inativo,Windows
+138,Srta. Julia Vargas,cirinogael-henrique@example.com,Marketing,06/09/1977,48,SENIOR,miguel73,2025-05-29,113,Inativo,Linux
+244,Sr. Otto Mendes,samuel37@example.com,TI,24/01/2001,24,PLENO,lauracunha,1900-01-01,45917,Inativo,MacOS
+244,Sr. Otto Mendes,samuel37@example.com,TI,24/01/2001,24,PLENO,lauracunha,1900-01-01,45917,Inativo,Linux
+608,Gustavo Henrique da Rocha,kamilly39@example.com,Marketing,16/12/1975,50,SENIOR,maria-eduardalopes,2025-05-13,129,Inativo,MacOS
+564,Dr. Ravi Lucca Camargo,raelbrito@example.com,Marketing,10/08/1986,39,SENIOR,melissamonteiro,2025-01-11,251,Inativo,Windows
+916,Ravy Viana,albuquerquealana@example.net,Financeiro,26/05/1989,36,SENIOR,anna-liz96,1900-01-01,45917,Inativo,MacOS
+861,Kevin Pimenta,garciacatarina@example.net,Marketing,10/06/2000,25,PLENO,ana-juliacosta,1900-01-01,45917,Inativo,Linux
+368,Vicente da Cunha,carolina86@example.org,TI,27/05/1986,39,SENIOR,luiza96,1900-01-01,45917,Inativo,Windows
+534,Júlia Garcia,jgarcia@example.net,Recursos Humanos,19/06/2006,19,PLENO,castrorhavi,2025-08-29,21,Ativo,MacOS
+814,Maria Júlia Araújo,mrodrigues@example.com,Vendas,24/05/1995,30,SENIOR,ninabarbosa,2025-08-23,27,Ativo,Linux
+633,Luara Santos,wleao@example.net,Marketing,20/06/1983,42,SENIOR,fernando99,2025-07-21,60,Ativo,MacOS
+886,Breno Correia,julia71@example.net,Financeiro,20/06/1995,30,SENIOR,bgomes,1900-01-01,45917,Inativo,Windows
+997,Enzo da Conceição,jbarbosa@example.net,Recursos Humanos,17/05/2006,19,PLENO,maria-eduarda45,1900-01-01,45917,Inativo,Windows
+846,Julia Rocha,andradesofia@example.org,Recursos Humanos,01/05/1975,50,SENIOR,iannunes,1900-01-01,45917,Inativo,MacOS
+635,Eloá Moraes,oliver16@example.com,Vendas,18/04/1985,40,SENIOR,paulomendes,1900-01-01,45917,Inativo,Linux
+636,Gabriel Monteiro,isaac76@example.net,TI,09/12/1978,47,SENIOR,tcarvalho,1900-01-01,45917,Inativo,MacOS
+463,Emanuel Costa,andrenovais@example.net,Vendas,29/04/2005,20,PLENO,luigi45,2025-01-29,233,Inativo,Linux
+800,Laura Cardoso,pcostela@example.com,Financeiro,18/09/1976,49,SENIOR,ceciliateixeira,2025-04-27,145,Inativo,Windows
+545,Sra. Ester Silva,mcunha@example.org,Vendas,17/10/1989,36,SENIOR,alvesjoao-lucas,1900-01-01,45917,Inativo,Windows
+992,Maria Julia Fonseca,da-luzantony@example.org,Vendas,26/12/2002,23,PLENO,maria-eduarda52,1900-01-01,45917,Inativo,MacOS
+948,Allana Aragão,monteiroarthur-miguel@example.com,Vendas,26/04/2000,25,PLENO,zleao,2025-04-24,148,Inativo,MacOS
+834,Cecilia Sá,moreiracecilia@example.org,TI,05/07/1999,26,PLENO,ravynunes,1900-01-01,45917,Inativo,MacOS
+848,Danilo Souza,fogacaraul@example.com,Recursos Humanos,22/11/1978,47,SENIOR,jnovaes,2025-06-24,87,Ativo,MacOS
+993,Benjamim Costela,nunesjoao@example.org,Recursos Humanos,03/08/1997,28,PLENO,machadobrenda,2025-05-16,126,Inativo,Windows
+585,Melissa Moreira,enzo56@example.net,Financeiro,15/05/2007,18,PLENO,fgoncalves,1900-01-01,45917,Inativo,Windows
+627,Rhavi Teixeira,oliveiraliam@example.net,Recursos Humanos,25/12/2000,25,PLENO,xrocha,1900-01-01,45917,Inativo,MacOS
+73,Yuri Rocha,ypereira@example.net,Vendas,27/09/1974,51,SENIOR,bvargas,1900-01-01,45917,Inativo,Linux
+774,Luara Caldeira,zmoura@example.com,Financeiro,03/12/1986,39,SENIOR,montenegroalana,2025-05-27,115,Inativo,MacOS
+939,Melissa Mendonça,dsantos@example.net,Recursos Humanos,08/09/1977,48,SENIOR,carolina27,1900-01-01,45917,Inativo,MacOS
+820,Pedro Henrique Mendonça,montenegroyasmin@example.com,Marketing,11/05/1981,44,SENIOR,jda-mota,2025-03-03,200,Inativo,MacOS
+183,Dom Rezende,fernanda06@example.com,Financeiro,06/10/1983,42,SENIOR,heloisamarques,2025-04-17,155,Inativo,Windows
+850,Luiz Miguel Vasconcelos,juan26@example.com,TI,07/04/1983,42,SENIOR,sofiasousa,1900-01-01,45917,Inativo,Linux
+333,Pedro Brito,mendoncafelipe@example.net,TI,21/04/1991,34,SENIOR,fernandesvicente,1900-01-01,45917,Inativo,Windows
+632,Enrico Abreu,leticia72@example.com,Financeiro,25/05/1993,32,SENIOR,kfonseca,2025-01-21,241,Inativo,MacOS
+632,Enrico Abreu,leticia72@example.com,Financeiro,25/05/1993,32,SENIOR,kfonseca,2025-01-21,241,Inativo,Linux
+632,Enrico Abreu,leticia72@example.com,Financeiro,25/05/1993,32,SENIOR,kfonseca,2025-01-21,241,Inativo,MacOS
+632,Enrico Abreu,leticia72@example.com,Financeiro,25/05/1993,32,SENIOR,kfonseca,2025-01-21,241,Inativo,Linux
